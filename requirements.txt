@@ -1,0 +1,27 @@
+flask
+requests
+python-dotenv
+
+# LangChain + HuggingFace
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+
+# Embeddings & Vector DB
+faiss-cpu
+sentence-transformers
+
+# HuggingFace Hub
+huggingface-hub
+
+# MySQL connector
+pymysql
+mysql-connector-python
+
+# PDF loaders
+pypdf
+
+# PyTorch
+torch
+transformers
